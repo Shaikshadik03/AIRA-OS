@@ -447,5 +447,5 @@ def build_pdf(filename):
     print(f"PDF successfully generated at: {filename}")
 
 if __name__ == "__main__":
-    output_path = r"C:\Users\arsha\.gemini\antigravity\scratch\aira\AIRA_OS_Master_Technical_Architecture.pdf"
+    output_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "AIRA_OS_Master_Technical_Architecture.pdf")
     build_pdf(output_path)
